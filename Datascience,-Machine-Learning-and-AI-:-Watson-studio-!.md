@@ -6,6 +6,8 @@ Watson Studio provides you with the environment and tools to solve your business
 With IBM Watson Studio, you can create Python, Scala, and R notebooks to analyze your data. If you want to work on more than one notebook at the same time, you can open multiple notebooks on separate browser tabs. You can collaborate with others on your notebooks, add comments, and view a history of your notebooks. You can open multiple notebooks at the same time, just right click on the edit button and select open in a new tab.
 **Learn more at:** https://dataplatform.ibm.com/docs/content/analyze-data/notebooks-parent.html?context=analytics
 
+![](https://github.com/cllebrun/Hackathons/blob/master/img/watsonstudio.png?raw=true)
+
 **Want to create a notebook ? :** https://dataplatform.ibm.com/docs/content/analyze-data/creating-notebooks.html?context=analytics&linkInPage=true
 
 IBM Watson Studio **is a collaborative environment with AI tools** that you and your team can use to collect and prepare training data, and to design, train, and deploy machine learning models.
