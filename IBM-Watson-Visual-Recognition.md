@@ -16,3 +16,13 @@ You have two options:
 **See the doc here:** https://console.bluemix.net/docs/services/visual-recognition/getting-started.html#getting-started-tutorial
 
 * Or you can train custom models to create specialized classes: https://console.bluemix.net/docs/services/visual-recognition/tutorial-custom-classifier.html#creating-a-custom-model
+
+* Did you know you can also integrate with Apple Core ML to classify images offline ?
+Visual Recognition now includes support for the Apple Core ML model format. You can use a Core ML version of your Visual Recognition model on your iOS apps.
+
+Start developing: To get started developing with Visual Recognition and Core ML, check out these projects on GitHub:
+
+Classify images locally: [Visual Recognition with Core ML External](https://github.com/watson-developer-cloud/visual-recognition-coreml)
+Integrate IBM Watson™ [Visual Recognition and Discovery with Core ML External](https://github.com/watson-developer-cloud/visual-recognition-with-discovery-coreml)
+Explore the SDK: [Swift SDK External](https://github.com/watson-developer-cloud/swift-sdk)
+
