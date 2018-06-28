@@ -1,1 +1,10 @@
-IBM Watson Assistant to create chatbots
+Want to integrate a chatbot in your app ?
+![](https://github.com/cllebrun/Hackathons/blob/master/img/watson%20assistant.png?raw=true)
+
+Check out the IBM Watson Assistant service and his online tool to create dialogs:
+
+**A demo here:** https://www.ibm.com/watson/services/conversation/demo/index.html#demo
+
+**The full doc here:** https://console.bluemix.net/docs/services/conversation/getting-started.html#gettingstarted
+
+How you can integrate with Slack & Facebook Messenger: https://github.com/IBM/slack-watson-bot
