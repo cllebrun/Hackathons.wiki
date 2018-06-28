@@ -1,10 +1,11 @@
 Want to integrate a CHATBOT in your app ?
 
+**A demo here:** https://www.ibm.com/watson/services/conversation/demo/index.html#demo
+
 ![](https://github.com/cllebrun/Hackathons/blob/master/img/watson%20assistant.png?raw=true)
 
 Check out the IBM Watson Assistant service and his online tool to create dialogs:
 
-**A demo here:** https://www.ibm.com/watson/services/conversation/demo/index.html#demo
 
 **The full doc here:** https://console.bluemix.net/docs/services/conversation/getting-started.html#gettingstarted
 
