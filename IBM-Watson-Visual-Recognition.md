@@ -12,16 +12,18 @@ You have several options:
 * * _Explicit Model (beta):_ Specifically for images of food items. 
 * * _Text Model (private beta):_ Text extraction from natural scene images. 
 
-**Watch the demo here:** https://www.ibm.com/watson/services/visual-recognition/demo/#demo
+**Watch the DEMO here:** https://www.ibm.com/watson/services/visual-recognition/demo/#demo
 
-**Look at the full doc here:** https://console.bluemix.net/docs/services/visual-recognition/getting-started.html#getting-started-tutorial
+**Look at the full DOC here:** https://console.bluemix.net/docs/services/visual-recognition/getting-started.html#getting-started-tutorial
+
+**APIs reference:** https://www.ibm.com/watson/developercloud/visual-recognition/api/v3/curl.html?curl#introduction
 
 ### 2. Train custom models to create specialized classes:
-### https://console.bluemix.net/docs/services/visual-recognition/tutorial-custom-classifier.html#creating-a-custom-model
+**- DOC:** https://console.bluemix.net/docs/services/visual-recognition/tutorial-custom-classifier.html#creating-a-custom-model
 
-**- tuto step by step:** https://github.com/fdescollonges/WatsonVisualRecognitionAdvanceWorkshop/blob/master/Lab2%20-%20Create%20custom%20classifier%20with%20UI/Lab2%20-%20Create%20custom%20classifier%20with%20UI.pdf
+**- TUTO step by step:** https://github.com/fdescollonges/WatsonVisualRecognitionAdvanceWorkshop/blob/master/Lab2%20-%20Create%20custom%20classifier%20with%20UI/Lab2%20-%20Create%20custom%20classifier%20with%20UI.pdf
 
-**- Full tutorial:** https://github.com/fdescollonges/WatsonVisualRecognitionAdvanceWorkshop
+**- Full TUTO:** https://github.com/fdescollonges/WatsonVisualRecognitionAdvanceWorkshop
 
 ### 3. Did you know you can also integrate with Apple Core ML?
 
