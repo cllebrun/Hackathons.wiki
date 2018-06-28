@@ -9,7 +9,7 @@ You have several options:
 * * _General Model:_ Default classification from thousands of classes.
 * * _Face Model:_ Facial analysis with age and gender. 
 * * _Food Model (beta):_ Whether an image is inappropriate for general use. 
-* * Explicit Model (beta): Specifically for images of food items. 
+* * _Explicit Model (beta):_ Specifically for images of food items. 
 * * _Text Model (private beta):_ Text extraction from natural scene images. 
 
 **Watch the demo here:** https://www.ibm.com/watson/services/visual-recognition/demo/#demo
