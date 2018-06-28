@@ -25,6 +25,8 @@ You have several options:
 
 **- Full TUTO:** https://github.com/fdescollonges/WatsonVisualRecognitionAdvanceWorkshop
 
+![](https://github.com/cllebrun/Hackathons/blob/master/img/vrmodels.png?raw=true)
+
 ### 3. Did you know you can also integrate with Apple Core ML?
 
 Visual Recognition now includes support for the Apple Core ML model format. You can use a Core ML version of your Visual Recognition model on your iOS apps.
