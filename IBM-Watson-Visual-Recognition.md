@@ -19,6 +19,10 @@ You have several options:
 ### Or you can train custom models to create specialized classes:
 ### https://console.bluemix.net/docs/services/visual-recognition/tutorial-custom-classifier.html#creating-a-custom-model
 
+**- tuto step by step:** https://github.com/fdescollonges/WatsonVisualRecognitionAdvanceWorkshop/blob/master/Lab2%20-%20Create%20custom%20classifier%20with%20UI/Lab2%20-%20Create%20custom%20classifier%20with%20UI.pdf
+
+**- Full tutorial:** https://github.com/fdescollonges/WatsonVisualRecognitionAdvanceWorkshop
+
 ### Did you know you can also integrate with Apple Core ML?
 
 Visual Recognition now includes support for the Apple Core ML model format. You can use a Core ML version of your Visual Recognition model on your iOS apps.
