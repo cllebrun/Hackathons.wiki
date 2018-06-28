@@ -9,3 +9,6 @@ Find more at : https://nodered.org/
 Create your Node-RED app on the cloud: https://console.bluemix.net/catalog/starters/node-red-starter
 
 That way you can easily use **IBM Watson services**, **IoT services** and **other APIs available on IBM Cloud** !
+
+_Cookbook:_ https://cookbook.nodered.org/
+_Library of nodes and flows:_ https://flows.nodered.org/?num_pages=1
