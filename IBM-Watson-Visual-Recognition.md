@@ -14,12 +14,12 @@ You have several options:
 
 **Watch the demo here:** https://www.ibm.com/watson/services/visual-recognition/demo/#demo
 
-**See the doc here:** https://console.bluemix.net/docs/services/visual-recognition/getting-started.html#getting-started-tutorial
+**Look at the full doc here:** https://console.bluemix.net/docs/services/visual-recognition/getting-started.html#getting-started-tutorial
 
-### **Or you can train custom models to create specialized classes: 
-### https://console.bluemix.net/docs/services/visual-recognition/tutorial-custom-classifier.html#creating-a-custom-model**
+### Or you can train custom models to create specialized classes:
+### https://console.bluemix.net/docs/services/visual-recognition/tutorial-custom-classifier.html#creating-a-custom-model
 
-## Did you know you can also integrate with Apple Core ML?
+### Did you know you can also integrate with Apple Core ML?
 
 Visual Recognition now includes support for the Apple Core ML model format. You can use a Core ML version of your Visual Recognition model on your iOS apps.
 
