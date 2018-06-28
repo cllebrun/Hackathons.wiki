@@ -14,4 +14,4 @@ _Cookbook:_ https://cookbook.nodered.org/
 
 _Library of nodes and flows:_ https://flows.nodered.org/?num_pages=1
 
-For creating IoT apps using Node-RED, you can also use the Watson IoT Platfrom Starter app on IBM Cloud: https://console.bluemix.net/catalog/starters/internet-of-things-platform-starter
+_For creating IoT apps using Node-RED_, you can also use the Watson IoT Platfrom Starter app on IBM Cloud: https://console.bluemix.net/catalog/starters/internet-of-things-platform-starter
