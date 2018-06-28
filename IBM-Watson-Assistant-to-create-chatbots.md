@@ -10,7 +10,7 @@ Check out the IBM Watson Assistant service and his online tool to create dialogs
 
 How you can integrate with Slack & Facebook Messenger: https://github.com/IBM/slack-watson-bot
 
-Watch the video explaining how the tooling works: https://youtu.be/h-u-5f8fZtc
+Watch the **video** explaining how the tooling works: https://youtu.be/h-u-5f8fZtc
 
-API reference: https://www.ibm.com/watson/developercloud/assistant/api/v1/curl.html?curl
+**API reference:** https://www.ibm.com/watson/developercloud/assistant/api/v1/curl.html?curl
 
